@@ -1,5 +1,5 @@
 {
-  "extends": "@repo/config/typescript-react",
+  "extends": "@repo/typescript-config/react.json",
   "compilerOptions": {
     "outDir": "dist"
   },

@@ -1,4 +1,4 @@
-import { config as reactConfig } from "@repo/config/eslint-react";
+import { config as reactConfig } from "@repo/eslint-config/react";
 
 /** @type {import("eslint").Linter.Config[]} */
 export default [

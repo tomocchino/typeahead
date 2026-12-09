@@ -77,9 +77,12 @@ importers:
         specifier: ^1.0.7
         version: 1.0.7(tailwindcss@3.4.19)
     devDependencies:
-      '@repo/config':
+      '@repo/eslint-config':
         specifier: workspace:*
-        version: link:../../packages/config
+        version: link:../../packages/eslint-config
+      '@repo/typescript-config':
+        specifier: workspace:*
+        version: link:../../packages/typescript-config
       '@types/node':
         specifier: ^25.9.4
         version: 25.9.4
@@ -108,7 +111,7 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  packages/config:
+  packages/eslint-config:
     devDependencies:
       '@eslint/js':
         specifier: ^9.39.4
@@ -133,7 +136,7 @@ importers:
         version: 7.1.1(eslint@9.39.4(jiti@1.21.7))
       eslint-plugin-turbo:
         specifier: ^2.10.4
-        version: 2.10.4(eslint@9.39.4(jiti@1.21.7))(turbo@2.10.4)
+        version: 2.10.4(eslint@9.39.4(jiti@1.21.7))(turbo@2.11.13)
       globals:
         specifier: ^16.5.0
         version: 16.5.0
@@ -159,9 +162,12 @@ importers:
       '@babel/preset-typescript':
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7)
-      '@repo/config':
+      '@repo/eslint-config':
         specifier: workspace:*
-        version: link:../config
+        version: link:../eslint-config
+      '@repo/typescript-config':
+        specifier: workspace:*
+        version: link:../typescript-config
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
@@ -180,6 +186,8 @@ importers:
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
+
+  packages/typescript-config: {}
 
 packages:
 
@@ -6178,11 +6186,11 @@ snapshots:
       string.prototype.matchall: 4.0.12
       string.prototype.repeat: 1.0.0
 
-  eslint-plugin-turbo@2.10.4(eslint@9.39.4(jiti@1.21.7))(turbo@2.10.4):
+  eslint-plugin-turbo@2.10.4(eslint@9.39.4(jiti@1.21.7))(turbo@2.11.13):
     dependencies:
       dotenv: 16.0.3
       eslint: 9.39.4(jiti@1.21.7)
-      turbo: 2.10.4
+      turbo: 2.11.13
 
   eslint-scope@8.4.0:
     dependencies:
