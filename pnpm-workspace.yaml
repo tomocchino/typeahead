@@ -3,13 +3,15 @@ packages:
   - "packages/*"
 
 allowBuilds:
+  "@parcel/watcher": false
   sharp: true
   unrs-resolver: true
 
 # next bundles its own postcss internally; force it to a patched release.
 overrides:
-  # Jest still requires vulnerable glob releases; keep its traversal dependency patched.
-  "glob@>=9.0.0 <=14.0.1": "^14.0.2"
+  # Jest still requires vulnerable glob/minimatch releases; keep its traversal dependencies patched.
+  "glob@>=9.0.0 <=14.0.5": "^14.0.6"
+  "minimatch@>=10.0.0 <11.0.10": "^11.0.10"
   "postcss@<8.5.28": "^8.5.28"
   "browserslist@<4.28.7": "^4.28.9"
   "baseline-browser-mapping@>=2.0.0 <2.11.0": "^2.11.21"

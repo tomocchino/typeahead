@@ -21,9 +21,9 @@
     "@repo/config": "workspace:*",
     "@types/jest": "^30.0.0",
     "@types/react": "19.2.7",
-    "babel-jest": "^30.4.1",
+    "babel-jest": "^30.5.2",
     "eslint": "^9.39.4",
-    "jest": "^30.4.2",
+    "jest": "^30.5.2",
     "typescript": "^5.9.3"
   }
 }
