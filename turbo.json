@@ -1,17 +1,44 @@
 {
   "$schema": "https://v2-11-13.turborepo.dev/schema.json",
   "tasks": {
+    "transit": {
+      "dependsOn": ["^transit"]
+    },
     "build": {
+      "description": "Build packages and applications",
       "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**"]
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "!**/*.test.{ts,tsx}",
+        "!README.md",
+        "!todo.md"
+      ]
     },
     "check-types": {
-      "dependsOn": ["^check-types"]
+      "description": "Type-check packages in parallel with upstream source awareness",
+      "dependsOn": ["transit"],
+      "inputs": ["$TURBO_DEFAULT$", "!README.md", "!todo.md"]
+    },
+    "lint": {
+      "description": "Lint packages while invalidating on shared config changes",
+      "dependsOn": ["^lint"],
+      "inputs": ["$TURBO_DEFAULT$", "!README.md", "!todo.md"]
+    },
+    "test": {
+      "description": "Run test suites",
+      "dependsOn": ["transit"],
+      "inputs": ["$TURBO_DEFAULT$", "!README.md", "!todo.md"]
+    },
+    "test:watch": {
+      "description": "Run test suites in interactive watch mode",
+      "cache": false,
+      "persistent": true,
+      "interactive": true
     },
     "dev": {
+      "description": "Run development servers",
       "persistent": true,
       "cache": false
-    },
-    "lint": {}
+    }
   }
 }

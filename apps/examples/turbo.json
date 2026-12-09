@@ -1,0 +1,13 @@
+{
+  "$schema": "https://v2-11-13.turborepo.dev/schema.json",
+  "extends": ["//"],
+  "tasks": {
+    "build": {
+      "outputs": [".next/**", "!.next/cache/**", "!.next/dev/**"],
+      "inputs": ["$TURBO_EXTENDS$", ".env*"]
+    },
+    "dev": {
+      "passThroughEnv": ["ACCESS_TOKEN"]
+    }
+  }
+}
