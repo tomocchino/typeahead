@@ -1,19 +1,21 @@
 {
   "name": "@tomocchino/typeahead",
   "version": "0.6.0",
+  "private": true,
   "homepage": "http://typeahead.tomocchino.com",
   "exports": {
     ".": "./src/index.ts",
     "./styles": "./src/css/styles.css"
   },
   "scripts": {
+    "check-types": "tsc --noEmit",
     "lint": "eslint .",
     "test": "jest",
     "test:watch": "jest --watch"
   },
-  "dependencies": {
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.29.7",
@@ -21,10 +23,12 @@
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "@types/jest": "^30.0.0",
-    "@types/react": "19.2.7",
+    "@types/react": "catalog:",
     "babel-jest": "^30.5.2",
-    "eslint": "^9.39.4",
+    "eslint": "catalog:",
     "jest": "^30.5.2",
-    "typescript": "^5.9.3"
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "typescript": "catalog:"
   }
 }

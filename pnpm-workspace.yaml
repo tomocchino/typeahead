@@ -2,6 +2,13 @@ packages:
   - "apps/*"
   - "packages/*"
 
+catalog:
+  "@types/react": "19.2.7"
+  eslint: "^9.39.4"
+  react: "^19.2.7"
+  react-dom: "^19.2.7"
+  typescript: "^5.9.3"
+
 allowBuilds:
   "@parcel/watcher": false
   sharp: true
