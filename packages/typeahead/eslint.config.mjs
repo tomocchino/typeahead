@@ -4,6 +4,19 @@ import { config as reactConfig } from "@repo/config/eslint-react";
 export default [
   ...reactConfig,
   {
+    // CommonJS config files at the package root run in Node, not the browser.
+    files: ["*.config.js"],
+    languageOptions: {
+      sourceType: "commonjs",
+      globals: {
+        module: "readonly",
+        require: "readonly",
+        process: "readonly",
+        __dirname: "readonly",
+      },
+    },
+  },
+  {
     // Jest provides these as ambient globals in test files.
     files: ["**/*.test.ts", "**/*.test.tsx"],
     languageOptions: {
