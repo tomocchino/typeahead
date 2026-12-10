@@ -20,6 +20,6 @@ export default [
     },
   },
   {
-    ignores: [".next/**", "build/**", "package/**", "dist/**"],
+    ignores: [".next/**", "build/**", "package/**", "dist/**", "next-env.d.ts"],
   },
 ];
