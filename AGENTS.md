@@ -16,7 +16,7 @@ This is a React typeahead component library implementing a high-performance pref
 ### Monorepo Structure
 
 - **Package manager**: `pnpm@11.10.0` (`pnpm-workspace.yaml` defines `apps/*`, `packages/*`, and a shared `catalog:` for `react`, `react-dom`, `@types/react`, `eslint`, and `typescript`)
-- **Task runner**: `turbo@2.11.13` (root `turbo.json` + package configurations in `apps/examples/turbo.json` and `packages/eslint-config/turbo.json`)
+- **Task runner**: Turborepo (`turbo`, root `turbo.json` + package configurations in `apps/examples/turbo.json` and `packages/eslint-config/turbo.json`)
 - **Node.js**: `>=20`
 
 Packages:
