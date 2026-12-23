@@ -16,6 +16,10 @@ allowBuilds:
 
 # next bundles its own postcss internally; force it to a patched release.
 overrides:
+  # Keep transitive range and selector parsing on patched releases.
+  "semver@>=6.0.0 <6.3.2": "^6.3.2"
+  "semver@>=7.0.0 <7.8.6": "^7.8.6"
+  "postcss-selector-parser@>=4.0.0-rc.0 <6.1.6": "^6.1.6"
   # Jest still requires vulnerable glob/minimatch releases; keep its traversal dependencies patched.
   "glob@>=9.0.0 <=14.0.5": "^14.0.6"
   "minimatch@>=10.0.0 <11.0.10": "^11.0.10"
